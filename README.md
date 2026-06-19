@@ -4,7 +4,7 @@
 
 *El tiempo no se cuenta, se siente.*
 
-![Mushin](https://mushin-project.vercel.app/og-image.png)
+![Mushin](https://getmushin.app/og-image.png)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 Mushin es un focus timer donde **un aura viva reemplaza al countdown**. Una forma orgánica que se contrae mientras te enfocas y se expande cuando descansas. Sin números. Sin estrés. Solo el ritmo de tu sesión.
 
-[**Ir a la app web →**](https://mushin-project.vercel.app)
+[**Ir a la app web →**](https://getmushin.app)
 
 ---
 
@@ -83,6 +83,6 @@ Sigue [SemVer](https://semver.org). Los releases se publican en este repo cuando
 
 *Mente sin interferencia.*
 
-[mushin-project.vercel.app](https://mushin-project.vercel.app) · [alfredoromero.dev](https://alfredoromero.dev)
+[getmushin.app](https://getmushin.app) · [alfredoromero.dev](https://alfredoromero.dev)
 
 </div>
